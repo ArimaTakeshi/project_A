@@ -1,0 +1,72 @@
+{
+	"project_type": "javascript",
+
+	"debugMode": 1,
+	"showFPS": false,
+	"frameRate": 60,
+	"noCache": false,
+	"id": "gameCanvas",
+	"renderMode": 0,
+	"engineDir": "frameworks/cocos2d-html5",
+
+	"modules": ["cocos2d"],
+
+	"jsList": [
+		"src/resource.js",
+		"src/Common/Common.js",
+		"src/Common/NativeHelper.js",
+		"src/Common/CommonUtil.js",
+
+		"src/Define/Sound.js",
+		"src/Define/LocalStorage.js",
+
+		"src/Master/item.js",
+		"src/Master/fortune.js",
+		"src/Master/shrine_repair.js",
+		"src/Master/character_tap_serif.js",
+		"src/Master/event_triggers.js",
+
+		"src/Manager/HardwareInputManager.js",
+		"src/Manager/SceneManager.js",
+		"src/Manager/SoundManager.js",
+		"src/Manager/ScreenManager.js",
+		"src/Manager/SettingsManager.js",
+		"src/Manager/UserInfoManager.js",
+		"src/Manager/EventManager.js",
+
+		"src/Common/LayerBase.js",
+		"src/Common/PopupBase.js",
+		"src/Common/MessageWindow.js",
+		"src/Common/FadeLayer.js",
+		"src/Common/BlockTouchLayer.js",
+		"src/Common/ConfigLayer.js",
+		"src/Common/HelpLayer.js",
+
+		"src/Save/SaveLayer.js",
+
+		"src/Title/TitleScene.js",
+		"src/Title/TitleLayer.js",
+		"src/Title/GalleryLayer.js",
+
+		"src/Game/BacklogLayer.js",
+		"src/Game/PrologueScene.js",
+		"src/Game/PrologueLayer.js",
+		"src/Game/GameBaseScene.js",
+		"src/Game/GameBaseLayer.js",
+		"src/Game/SelectMapLayer.js",
+		"src/Game/ShopLayer.js",
+		"src/Game/WorkLayer.js",
+		"src/Game/HotSpringLayer.js",
+		"src/Game/ShrineLayer.js",
+		"src/Game/WorshipLayer.js",
+		"src/Game/ShrineRepairLayer.js",
+		"src/Game/ShrineCleanLayer.js",
+		"src/Game/TalkLayer.js",
+		"src/Game/EventLayer.js",
+
+		"src/Result/ResultScene.js",
+		"src/Result/ResultLayer.js",
+
+		"main.js"
+	]
+}
